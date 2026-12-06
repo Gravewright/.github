@@ -18,70 +18,56 @@ tokens, fichas, dados e anotações da campanha em um mundo que você controla.
 - **Leve a história adiante.** Prepare sessões fora da mesa com diários, missões, relógios, pistas e mapas mentais. Mantenha o histórico dos diários e as anotações da campanha juntos.
 - **Deixe a mesa com a sua cara.** Hospede sua instalação e adicione sistemas e módulos pelo Marketplace.
 
-O Gravewright 0.3.10 corrige reconexões repetidas com grandes coleções de
-compêndios, reduz a espera pelo banco durante o jogo e acrescenta diagnósticos
-do servidor com data e hora.
+O Gravewright **0.4.0** traz um launcher gráfico portátil, mapas procedurais,
+edição pelo assistente MCP e geração opcional de imagens com ComfyUI.
 
 ### Comece sua primeira mesa
 
-Baixe o [ZIP completo da 0.3.10 e seu checksum](https://github.com/Gravewright/gravewright/releases/tag/v0.3.10),
-extraia em uma pasta gravável e execute o instalador da sua plataforma:
+Escolha o ZIP da sua plataforma na [release 0.4.0](https://github.com/Gravewright/gravewright/releases/tag/v0.4.0),
+confira o SHA-256 e extraia a pasta completa. Abra o launcher e clique em
+**Preparar e iniciar**. Depois, crie sua conta de administrador no navegador.
 
-| Plataforma | Instalador | Iniciar a mesa |
-| --- | --- | --- |
-| [Windows 10 (1803+) / 11, x64](https://github.com/Gravewright/gravewright/blob/v0.3.10/docs/pt-BR/windows-runner.md) | `Install Windows.bat` | `Gravewright Runner.bat` |
-| [Linux, x64 / ARM64](https://github.com/Gravewright/gravewright/blob/v0.3.10/docs/pt-BR/linux-runner.md) | `bash "./Install Linux.sh"` | `bash "./Gravewright Runner.sh"` |
-| [macOS 13.5+, Intel / Apple Silicon](https://github.com/Gravewright/gravewright/blob/v0.3.10/docs/pt-BR/macos-runner.md) | `Install macOS.command` | `Gravewright Runner.command` |
+| Plataforma | Launcher |
+| --- | --- |
+| Windows x64 | `Gravewright.exe` |
+| Linux x64 | `Gravewright.AppImage` |
+| macOS Intel / Apple Silicon | `Gravewright.app`, no pacote da sua arquitetura |
 
-O instalador prepara ferramentas, dependências e configurações e cria seu Runner.
-Abra-o, crie a conta de administrador pelo navegador e comece sua campanha.
-Ferramentas e pacotes ausentes precisam de internet; consulte os requisitos no
-guia de cada plataforma. Configuração, dados da campanha e ferramentas gerenciadas
-ficam por padrão dentro da instalação extraída.
+O launcher mostra progresso, inicia e para o VTT e oferece logs, verificação,
+reparo, idioma, porta e acesso às atualizações. Ferramentas ausentes precisam
+de internet na primeira preparação. Configuração, campanhas e ferramentas
+ficam dentro da instalação extraída. Mantenha o executável junto do projeto.
 
-O Runner inicia localmente no seu computador. Para convidar jogadores pela rede
-ou pela internet, siga o [guia de hospedagem](https://github.com/Gravewright/gravewright/blob/v0.3.10/docs/pt-BR/deployment.md).
-Os dados da campanha ficam sob seu controle.
+O AppImage exige glibc 2.35+ e FUSE. O macOS exige 13.5 ou superior; no Intel,
+a preparação também exige as Command Line Tools da Apple. Os pacotes não têm
+assinatura e os de macOS ainda não têm notarização. O ZIP de código inclui os
+instaladores de terminal, inclusive Linux ARM64. Veja o
+[guia do launcher](https://github.com/Gravewright/gravewright/blob/v0.4.0/docs/pt-BR/launcher.md) e os requisitos de cada plataforma.
 
-### Disponível: Gravewright 0.3.10 Alpha
+Para convidar jogadores pela rede ou internet, revise as configurações de rede
+e siga o [guia de hospedagem](https://github.com/Gravewright/gravewright/blob/v0.4.0/docs/pt-BR/deployment.md).
 
-Mensagens grandes de tempo real viajam em frames menores, evitando o ciclo de
-reconexão causado por diretórios grandes de compêndios. O navegador guarda os
-diretórios já recebidos e apaga essas cópias ao sair da conta. Comandos grandes
-demais são recusados sem reenvios repetidos após reconectar.
+### Disponível: Gravewright 0.4.0 Alpha
 
-Atualizações da mesa reutilizam consultas de participação e acesso à cena em
-cada entrega. Leituras do armazenamento de módulos deixam de segurar o bloqueio
-de escrita do SQLite, reduzindo a disputa com movimentos de tokens, chat e
-presença. As escritas mantêm a verificação de revisão.
+- **Gere e edite mapas.** Doze tipos de terreno, sementes, variantes e assets por tipo. Tudo além do piso básico é opcional; mapas fechados podem ter entrada e terrenos com água aceitam percentual de cobertura.
+- **Prepare com o assistente.** Ferramentas MCP limitadas à campanha editam mapas, trocam assets, inserem luzes e efeitos, configuram objetos inteligentes com modelos ou nodes e atualizam a cena vinculada.
+- **Use suas imagens.** Importe imagens e, opcionalmente, conecte o ComfyUI para gerar assets com workflows aprovados. Modelos, ComfyUI e assinaturas de IA são configurados separadamente.
+- **Ajuste pela interface.** Configurações da instalação ficam no VTT e em `data/configuration.json`. Preferências antigas reconhecidas do `.env` são migradas com cópia privada para recuperação.
 
-O Runner registra avisos e erros com data e hora em `data/logs/server.log`.
-Diagnósticos do banco identificam operações lentas e esperas pelo bloqueio de
-escrita sem registrar texto SQL, parâmetros ou conteúdo de documentos.
+[Veja a nova demonstração da 0.4.0](https://gravewright.com/pt-br.html#experience) ·
+[Map Builder](https://github.com/Gravewright/gravewright/blob/v0.4.0/docs/pt-BR/map-builder.md) ·
+[MCP e ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.0/docs/pt-BR/mcp.md)
 
-Esta versão não acrescenta migrações de banco em relação à anterior. Faça backup,
-siga o fluxo normal do instalador e recarregue as abas conectadas após atualizar.
-Pacotes de sistema existentes mantêm a compatibilidade.
-Consulte o [guia de módulos](https://github.com/Gravewright/gravewright/blob/v0.3.10/docs/pt-BR/modules.md).
+Esta release acrescenta cinco migrações do assistente e uma que ativa os pacotes
+de idioma nas mesas existentes, preservando seleções explícitas. Pare o VTT,
+faça backup conjunto de `.env`, `data/` e extensões locais e atualize pelo
+instalador ou **Administração → Atualizações**. Recarregue as abas depois.
+O atualizador usa o ZIP de código; trocar o executável gráfico exige o pacote
+da plataforma com o aplicativo fechado. O SDK permanece `1.0.0`.
 
-Gere ou atualize uma cena privada antes de compartilhá-la. Importe uma imagem
-pronta como fundo, ou arquivos `.uvtt`, `.dd2vtt` e `.df2vtt` pelo Builder para
-criar uma cena vinculada e um projeto editável. A importação pela lista de cenas
-cria uma cena nativa que o Builder pode adotar. Uma imagem pronta não reconstrói
-suas camadas originais; a conversão Universal VTT preserva a geometria e as luzes
-compatíveis, com os limites de formato descritos no guia.
-
-**[Baixe o Gravewright 0.3.10 Alpha](https://github.com/Gravewright/gravewright/releases/download/v0.3.10/Gravewright-0.3.10-django.zip)** ·
-[SHA-256](https://github.com/Gravewright/gravewright/releases/download/v0.3.10/Gravewright-0.3.10-django.zip.sha256) ·
-[Novidades da versão](https://github.com/Gravewright/gravewright/blob/v0.3.10/docs/releases/0.3.10.md) ·
-[Guia do Map Builder](https://github.com/Gravewright/gravewright/blob/v0.3.10/docs/pt-BR/map-builder.md) ·
-[Guia do Universal VTT](https://github.com/Gravewright/gravewright/blob/v0.3.10/docs/pt-BR/universal-vtt.md)
-
-O Gravewright segue em desenvolvimento Alpha. Faça backup conjunto da configuração,
-dos dados da campanha e das extensões locais antes de atualizar. Consulte as
-[instruções de atualização](https://github.com/Gravewright/gravewright/blob/v0.3.10/docs/releases/0.3.10.md#download-e-atualização)
-e o [guia de uso](https://github.com/Gravewright/gravewright/blob/v0.3.10/docs/pt-BR/user-guide.md)
-para instalação e fluxos disponíveis.
+**[Baixar 0.4.0 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.0)** ·
+[Novidades e migração](https://github.com/Gravewright/gravewright/blob/v0.4.0/docs/releases/0.4.0.md) ·
+[Guia de uso](https://github.com/Gravewright/gravewright/blob/v0.4.0/docs/pt-BR/user-guide.md)
 
 ### Escolha como jogar
 
