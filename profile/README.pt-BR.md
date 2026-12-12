@@ -41,8 +41,8 @@ ficam dentro da instalação extraída. Mantenha o executável junto do projeto.
 
 O AppImage exige glibc 2.35+ e FUSE. O macOS exige 13.5 ou superior; no Intel,
 a preparação também exige as Command Line Tools da Apple. Os pacotes não têm
-assinatura e os de macOS ainda não têm notarização. O ZIP de código inclui os
-instaladores de terminal, inclusive Linux ARM64. Veja o
+assinatura e os de macOS ainda não têm notarização. O ZIP Linux completo inclui
+o AppImage e os arquivos necessários; o Linux ARM64 ainda não tem pacote gráfico. Veja o
 [guia do launcher](https://github.com/Gravewright/gravewright/blob/v0.4.1/docs/pt-BR/launcher.md) e os requisitos de cada plataforma.
 
 Para convidar jogadores pela rede ou internet, revise as configurações de rede
@@ -66,10 +66,12 @@ CC0; Warlock's Gauntlet usa CC BY 3.0 e Omnihunter usa CC BY-SA 3.0. Consulte os
 
 A migração `0016_mapasset_builder_metadata` preserva tipos, coleções, famílias e
 créditos de imagens de módulos importadas para a campanha. Pare o VTT, faça
-backup conjunto de `.env`, `data/` e extensões locais e atualize pelo instalador
-ou **Administração → Atualizações**. Recarregue as abas depois. Preserve as
+backup conjunto de `.env`, `data/` e extensões locais e abra o pacote nativo completo
+para preparar a atualização. A primeira migração da 0.4.0 ou anterior exige essa
+substituição manual; atualizações compatíveis posteriores usam
+**Administração → Atualizações**. Recarregue as abas depois. Preserve as
 migrações anteriores ao atualizar uma versão mais antiga. O atualizador usa o
-ZIP de código; trocar o executável gráfico exige o pacote da plataforma com o
+ZIP interno; trocar o executável gráfico exige o pacote da plataforma com o
 aplicativo fechado. O SDK permanece `1.0.0`.
 
 **[Baixar 0.4.1 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.1)** ·
@@ -88,7 +90,7 @@ Escolha sistemas e módulos pelo
 [Marketplace assinado](https://github.com/Gravewright/marketplace) ou use as APIs
 documentadas para criar ferramentas para o seu grupo.
 
-O **[Translator 0.1.4](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.4)**
+O **[Translator 0.1.5](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.5)**
 permite que cada jogador escolha inglês, português brasileiro ou espanhol para a
 interface compatível. Inglês é o padrão. Módulos independentes podem usar a mesma
 API oficial de tradução; nomes e histórias escritos pelo seu grupo permanecem como vocês criaram.

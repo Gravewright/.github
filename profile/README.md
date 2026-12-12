@@ -41,8 +41,8 @@ stay inside the extracted installation. Keep the executable beside the project.
 
 AppImage requires glibc 2.35+ and FUSE. macOS requires 13.5 or newer; Intel
 preparation also needs Apple's Command Line Tools. Packages are unsigned and
-macOS packages are not notarized. The source ZIP includes terminal installers,
-also supporting Linux ARM64. See the
+macOS packages are not notarized. The complete Linux ZIP includes the AppImage
+and its required application files; Linux ARM64 has no graphical package yet. See the
 [launcher guide](https://github.com/Gravewright/gravewright/blob/v0.4.1/docs/en/launcher.md) and platform requirements.
 
 To invite players over your network or the internet, review network settings
@@ -66,9 +66,11 @@ Warlock's Gauntlet uses CC BY 3.0 and Omnihunter uses CC BY-SA 3.0. See the
 
 Migration `0016_mapasset_builder_metadata` preserves roles, collections, families
 and credits for module images imported into the campaign. Stop the VTT, back up
-`.env`, `data/` and local extensions together and upgrade through the installer
-or **Administration → Updates**. Reload browser tabs afterwards. Retain earlier
-migrations when upgrading an older release. The updater uses the source ZIP;
+`.env`, `data/` and local extensions together, and open the complete native
+package to prepare the upgrade. The first migration from 0.4.0 or older requires
+this manual replacement; subsequent compatible updates use
+**Administration → Updates**. Reload browser tabs afterwards. Retain earlier
+migrations when upgrading an older release. The updater uses an internal payload ZIP;
 replacing the graphical executable requires the platform package with the
 application closed. The SDK remains `1.0.0`.
 
@@ -88,7 +90,7 @@ Choose systems and modules through the signed
 [Marketplace](https://github.com/Gravewright/marketplace), or use the documented
 APIs to create tools for your group.
 
-**[Translator 0.1.4](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.4)**
+**[Translator 0.1.5](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.5)**
 lets each player choose English, Brazilian Portuguese or Spanish for the
 supported interface. English is the default. Independent modules can use the
 same official translation API; names and stories written by your group remain yours.
