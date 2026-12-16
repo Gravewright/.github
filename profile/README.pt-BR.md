@@ -18,13 +18,14 @@ tokens, fichas, dados e anotações da campanha em um mundo que você controla.
 - **Leve a história adiante.** Prepare sessões fora da mesa com diários, missões, relógios, pistas e mapas mentais. Mantenha o histórico dos diários e as anotações da campanha juntos.
 - **Deixe a mesa com a sua cara.** Hospede sua instalação e adicione sistemas e módulos pelo Marketplace.
 
-O Gravewright **0.4.1** amplia o Map Builder com salas desenhadas, spray de
-objetos, mapas procedurais orgânicos e uma biblioteca top-down com créditos.
-O launcher portátil e as integrações opcionais MCP e ComfyUI continuam disponíveis.
+O Gravewright **0.4.2** oferece duas formas de organizar a mesma mesa: janelas
+flutuantes no Gravewright Mode ou uma lateral fixa no Classic Mode. Resultados
+de dados compactos, rolagens por cena e controles diretos de alcance de luz e
+som mantêm a sessão no mapa.
 
 ### Comece sua primeira mesa
 
-Escolha o ZIP da sua plataforma na [release 0.4.1](https://github.com/Gravewright/gravewright/releases/tag/v0.4.1),
+Escolha o ZIP da sua plataforma na [release 0.4.2](https://github.com/Gravewright/gravewright/releases/tag/v0.4.2),
 confira o SHA-256 e extraia a pasta completa. Abra o launcher e clique em
 **Preparar e iniciar**. Depois, crie sua conta de administrador no navegador.
 
@@ -43,41 +44,45 @@ O AppImage exige glibc 2.35+ e FUSE. O macOS exige 13.5 ou superior; no Intel,
 a preparação também exige as Command Line Tools da Apple. Os pacotes não têm
 assinatura e os de macOS ainda não têm notarização. O ZIP Linux completo inclui
 o AppImage e os arquivos necessários; o Linux ARM64 ainda não tem pacote gráfico. Veja o
-[guia do launcher](https://github.com/Gravewright/gravewright/blob/v0.4.1/docs/pt-BR/launcher.md) e os requisitos de cada plataforma.
+[guia do launcher](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/pt-BR/launcher.md) e os requisitos de cada plataforma.
 
 Para convidar jogadores pela rede ou internet, revise as configurações de rede
-e siga o [guia de hospedagem](https://github.com/Gravewright/gravewright/blob/v0.4.1/docs/pt-BR/deployment.md).
+e siga o [guia de hospedagem](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/pt-BR/deployment.md).
 
-### Disponível: Gravewright 0.4.1 Alpha
+### Disponível: Gravewright 0.4.2 Alpha
 
-- **Desenhe salas e espalhe objetos.** Seis formatos de sala criam chão e paredes editáveis em um arraste, com materiais separados e uma etapa de desfazer. O spray de objetos ajusta quantidade e espaçamento.
-- **Gere mapas com formas naturais.** Doze tipos de mapa têm opções por contexto, quantidade de salas limitada à capacidade e cor de fundo personalizável. Cavernas têm túneis diagonais, cidades conectam portas e praças, e florestas distribuem árvores por toda a grade.
-- **Organize seu espaço.** Painéis recolhíveis independentes, ajustes essenciais e avançados e modo somente mapa com Tab. Favoritos, imagens recentes, coleções, tamanhos de miniatura e prévias maiores ajudam a escolher materiais.
-- **Escolha arte com créditos.** Instale opcionalmente 985 imagens top-down em 22 grupos de 18 fontes, ou importe pacotes declarativos de módulos. Arquivos próprios, famílias e coleções também podem alimentar o gerador procedural.
+- **Escolha seu layout.** Gravewright Mode e Classic Mode compartilham ferramentas, diários, pistas e mapas mentais. Os ajustes de entrada mostram o layout imediatamente e oferecem estilos de condições e qualidade gráfica.
+- **Role para o público certo.** `/roll` compartilha com a campanha; `/rs`, com quem está vendo o mapa atual. Cartões compactos mostram fórmula, ícone do dado correspondente, resultado e detalhes expansíveis.
+- **Desenhe na mesa.** Escreva diretamente no mapa, escolha fonte e cor e use os controles de desenho e medição nas janelas padronizadas de ferramentas.
+- **Controle o que os jogadores veem.** Ícones de portas respeitam a visão atual; jogadores precisam de um token controlado próximo para operá-las. Luzes e shaders que emitem luz podem revelar visão opcionalmente, respeitando paredes e névoa.
+- **Ajuste a atmosfera no mapa.** Arraste o alcance de uma luz ou fonte de som selecionada. O som pode aumentar conforme os tokens controlados se aproximam ou manter volume constante dentro do alcance.
+
+O Map Builder continua disponível com desenho de salas, spray de objetos, doze
+tipos de mapa procedural e uma biblioteca opcional de 985 imagens top-down de
+18 fontes com créditos.
 
 A arte incluída preserva os autores, arquivos originais e licenças: a maioria é
 CC0; Warlock's Gauntlet usa CC BY 3.0 e Omnihunter usa CC BY-SA 3.0. Consulte os
-[créditos e avisos completos](https://github.com/Gravewright/gravewright/blob/v0.4.1/THIRD_PARTY_NOTICES.pt-BR.md).
+[créditos e avisos completos](https://github.com/Gravewright/gravewright/blob/v0.4.2/THIRD_PARTY_NOTICES.pt-BR.md).
 2-Minute Tabletop não está incluído enquanto a autorização está pendente.
 
 [Conheça o editor](https://gravewright.com/pt-br.html#experience) ·
-[Guia do Map Builder 0.4.1](https://github.com/Gravewright/gravewright/blob/v0.4.1/docs/pt-BR/map-builder.md) ·
-[MCP e ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.1/docs/pt-BR/mcp.md)
+[Guia do Map Builder 0.4.2](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/pt-BR/map-builder.md) ·
+[MCP e ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/pt-BR/mcp.md)
 
-A migração `0016_mapasset_builder_metadata` preserva tipos, coleções, famílias e
-créditos de imagens de módulos importadas para a campanha. Pare o VTT, faça
-backup conjunto de `.env`, `data/` e extensões locais e abra o pacote nativo completo
-para preparar a atualização. A primeira migração da 0.4.0 ou anterior exige essa
-substituição manual; atualizações compatíveis posteriores usam
-**Administração → Atualizações**. Recarregue as abas depois. Preserve as
-migrações anteriores ao atualizar uma versão mais antiga. O atualizador usa o
-ZIP interno; trocar o executável gráfico exige o pacote da plataforma com o
-aplicativo fechado. O SDK permanece `1.0.0`.
+Pare o VTT e faça backup conjunto de `.env`, `data/` e extensões locais antes
+de atualizar. A partir da 0.4.1, use o aplicativo nativo ou as atualizações
+compatíveis em **Administração → Atualizações**. Instalações na 0.4.0 ou anterior
+ainda exigem o pacote nativo completo da plataforma. A nova preferência dos
+ajustes de entrada preserva o conteúdo das campanhas e as escolhas anteriores
+de interface. Recarregue as abas depois. O atualizador usa o ZIP interno;
+trocar o executável gráfico exige o pacote da plataforma com o aplicativo
+fechado. O SDK permanece `1.0.0`.
 
-**[Baixar 0.4.1 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.1)** ·
-[Novidades e migração](https://github.com/Gravewright/gravewright/blob/v0.4.1/docs/releases/0.4.1.md#português) ·
-[Atualização e recuperação](https://github.com/Gravewright/gravewright/blob/v0.4.1/docs/pt-BR/upgrading.md) ·
-[Guia de uso](https://github.com/Gravewright/gravewright/blob/v0.4.1/docs/pt-BR/user-guide.md)
+**[Baixar 0.4.2 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.2)** ·
+[Novidades e migração](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/releases/0.4.2.md#português) ·
+[Atualização e recuperação](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/pt-BR/upgrading.md) ·
+[Guia de uso](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/pt-BR/user-guide.md)
 
 ### Escolha como jogar
 
