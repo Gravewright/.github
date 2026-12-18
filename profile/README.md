@@ -18,13 +18,13 @@ character sheets, dice and campaign notes together in a world you control.
 - **Carry the story forward.** Prepare sessions outside the table with journals, quests, clocks, clues and mind maps. Keep journal history and campaign notes together.
 - **Make the table yours.** Host your own installation and extend it with systems and modules from the Marketplace.
 
-Gravewright **0.4.2** brings two ways to arrange the same table: floating windows
-in Gravewright Mode or a fixed sidebar in Classic Mode. Compact dice results,
-scene rolls and direct controls for light and sound ranges keep play on the map.
+Gravewright **0.4.3** adds assisted wall detection and refinement, explored
+terrain, camera following and diagonal token movement. Paint examples directly
+on the map, review the suggested walls and confirm when ready.
 
 ### Start your first table
 
-Choose your platform ZIP from the [0.4.2 release](https://github.com/Gravewright/gravewright/releases/tag/v0.4.2),
+Choose your platform ZIP from the [0.4.3 release](https://github.com/Gravewright/gravewright/releases/tag/v0.4.3),
 verify its SHA-256 and extract the complete folder. Open the launcher and click
 **Prepare and start**, then create your administrator account in the browser.
 
@@ -43,43 +43,43 @@ AppImage requires glibc 2.35+ and FUSE. macOS requires 13.5 or newer; Intel
 preparation also needs Apple's Command Line Tools. Packages are unsigned and
 macOS packages are not notarized. The complete Linux ZIP includes the AppImage
 and its required application files; Linux ARM64 has no graphical package yet. See the
-[launcher guide](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/en/launcher.md) and platform requirements.
+[launcher guide](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/en/launcher.md) and platform requirements.
 
 To invite players over your network or the internet, review network settings
-and follow the [hosting guide](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/en/deployment.md).
+and follow the [hosting guide](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/en/deployment.md).
 
-### Available now: Gravewright 0.4.2 Alpha
+### Available now: Gravewright 0.4.3 Alpha
 
-- **Choose your layout.** Gravewright Mode and Classic Mode share the same tools, journals, clues and mind maps. Entry settings preview the layout immediately and offer condition styles and rendering quality.
-- **Roll for the right audience.** `/roll` shares with the campaign; `/rs` shares with viewers of the current scene. Compact cards show the formula, matching die icon, result and expandable details.
-- **Draw on the table.** Write text directly on the map, choose its font and color, and use drawing and measurement controls inside the shared tool windows.
-- **Control what players see.** Door icons follow current vision; players need a nearby controlled token to operate them. Lights and light-emitting shaders can optionally reveal vision, respecting walls and fog.
-- **Adjust the atmosphere in place.** Drag a selected light or scene sound's range on the map. Sound sources can grow louder as controlled tokens approach, or keep a constant volume inside their range.
+- **Teach the wall detector.** Paint walls, non-wall areas and optional ignored regions. Straight, Organic and Hybrid architecture use different training models. Review the preview; detection does not guarantee complete or correct walls.
+- **Refine and edit.** Clean isolated fragments and tiny attached loops, prune short branches and simplify centerlines. Adjust individual nodes and review the current sample count against the minimum of 15.
+- **Explore the map.** Keep explored terrain in gray while hiding unseen live objects. Optionally test GM movement against walls.
+- **Follow the party.** Let the camera follow a controlled token near the viewport edge. Combine arrow keys or drag with the mouse for diagonal movement.
+- **Keep play responsive.** Training and refinement show progress and release the database while computing. Translator 0.1.6 includes the new controls and errors in English, Brazilian Portuguese and Spanish.
 
 Map Builder remains available with room drawing, object spray, twelve procedural
 map types and an optional library of 985 top-down images from 18 credited sources.
 
 Included artwork retains its authors, original files and licenses: most is CC0;
 Warlock's Gauntlet uses CC BY 3.0 and Omnihunter uses CC BY-SA 3.0. See the
-[complete credits and notices](https://github.com/Gravewright/gravewright/blob/v0.4.2/THIRD_PARTY_NOTICES.md).
+[complete credits and notices](https://github.com/Gravewright/gravewright/blob/v0.4.3/THIRD_PARTY_NOTICES.md).
 2-Minute Tabletop is not included while permission is pending.
 
 [Explore the editor](https://gravewright.com/#experience) ·
-[Map Builder 0.4.2 guide](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/en/map-builder.md) ·
-[MCP and ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/en/mcp.md)
+[Map Builder 0.4.3 guide](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/en/map-builder.md) ·
+[MCP and ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/en/mcp.md)
 
 Stop the VTT and back up `.env`, `data/` and local extensions together before
-upgrading. From 0.4.1, use the native application or compatible updates in
+upgrading. From 0.4.2, use the native application or compatible updates in
 **Administration → Updates**. Installations on 0.4.0 or earlier still require the
-complete native platform package. The new entry-settings preference preserves
-campaign content and previous interface choices. Reload browser tabs afterwards.
+complete native platform package. Additive map migrations 0017–0019 preserve existing campaign walls and store
+private training samples without image crops. Reload browser tabs afterwards.
 The updater uses an internal payload ZIP; replacing the graphical executable
 requires the platform package with the application closed. The SDK remains `1.0.0`.
 
-**[Download 0.4.2 and checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.2)** ·
-[Changes and migration](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/releases/0.4.2.md#english) ·
-[Upgrade and recovery](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/en/upgrading.md) ·
-[User guide](https://github.com/Gravewright/gravewright/blob/v0.4.2/docs/en/user-guide.md)
+**[Download 0.4.3 and checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.3)** ·
+[Changes and migration](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/releases/0.4.3.md#english) ·
+[Upgrade and recovery](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/en/upgrading.md) ·
+[User guide](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/en/user-guide.md)
 
 ### Choose how you play
 
@@ -92,7 +92,7 @@ Choose systems and modules through the signed
 [Marketplace](https://github.com/Gravewright/marketplace), or use the documented
 APIs to create tools for your group.
 
-**[Translator 0.1.5](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.5)**
+**[Translator 0.1.6](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.6)**
 lets each player choose English, Brazilian Portuguese or Spanish for the
 supported interface. English is the default. Independent modules can use the
 same official translation API; names and stories written by your group remain yours.
