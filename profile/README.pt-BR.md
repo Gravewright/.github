@@ -18,13 +18,13 @@ tokens, fichas, dados e anotações da campanha em um mundo que você controla.
 - **Leve a história adiante.** Prepare sessões fora da mesa com diários, missões, relógios, pistas e mapas mentais. Mantenha o histórico dos diários e as anotações da campanha juntos.
 - **Deixe a mesa com a sua cara.** Hospede sua instalação e adicione sistemas e módulos pelo Marketplace.
 
-O Gravewright **0.4.3** traz detecção assistida e refino de paredes, terreno
-explorado, câmera acompanhando tokens e movimento diagonal. Pinte exemplos
-diretamente no mapa, revise as paredes sugeridas e confirme quando estiver pronto.
+O Gravewright **0.4.5** permite revelar um documento para os jogadores que você
+escolher, definir quem abre cada relógio, pista ou mapa mental e manter a mesa
+inteira na mesma edição de regras.
 
 ### Comece sua primeira mesa
 
-Escolha o ZIP da sua plataforma na [release 0.4.3](https://github.com/Gravewright/gravewright/releases/tag/v0.4.3),
+Escolha o ZIP da sua plataforma na [release 0.4.5](https://github.com/Gravewright/gravewright/releases/tag/v0.4.5),
 confira o SHA-256 e extraia a pasta completa. Abra o launcher e clique em
 **Preparar e iniciar**. Depois, crie sua conta de administrador no navegador.
 
@@ -43,18 +43,18 @@ O AppImage exige glibc 2.35+ e FUSE. O macOS exige 13.5 ou superior; no Intel,
 a preparação também exige as Command Line Tools da Apple. Os pacotes não têm
 assinatura e os de macOS ainda não têm notarização. O ZIP Linux completo inclui
 o AppImage e os arquivos necessários; o Linux ARM64 ainda não tem pacote gráfico. Veja o
-[guia do launcher](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/pt-BR/launcher.md) e os requisitos de cada plataforma.
+[guia do launcher](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/launcher.md) e os requisitos de cada plataforma.
 
 Para convidar jogadores pela rede ou internet, revise as configurações de rede
-e siga o [guia de hospedagem](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/pt-BR/deployment.md).
+e siga o [guia de hospedagem](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/deployment.md).
 
-### Disponível: Gravewright 0.4.3 Alpha
+### Disponível: Gravewright 0.4.5 Alpha
 
-- **Ensine o detector.** Pinte paredes, áreas que não são parede e regiões ignoradas opcionais. As arquiteturas Reta, Orgânica e Híbrida usam modelos de treino diferentes. Revise a prévia; a detecção não garante paredes completas ou corretas.
-- **Refine e edite.** Limpe fragmentos e elos minúsculos presos, pode fiapos e simplifique os traços centrais. Ajuste nós individuais e confira a quantidade atual de amostras frente ao mínimo de 15.
-- **Explore o mapa.** Mantenha o terreno explorado em cinza sem revelar objetos vivos fora da visão. Teste opcionalmente o movimento do mestre contra paredes.
-- **Acompanhe o grupo.** A câmera segue o token controlado perto da borda visível. Combine setas ou arraste com o mouse para mover na diagonal.
-- **Mantenha a mesa responsiva.** Treino e refino mostram progresso e liberam o banco durante o cálculo. O Translator 0.1.6 inclui os novos controles e erros em inglês, português brasileiro e espanhol.
+- **Revele a página certa.** Abra um diário, ficha, item, relógio, pista ou mapa mental para os jogadores escolhidos com **Revelar**. A visualização é somente para leitura, fecha após 90 segundos e não altera as permissões salvas.
+- **Escolha quem vê cada ferramenta.** Defina o acesso padrão e exceções por jogador para relógios, pistas e mapas mentais.
+- **Joguem na mesma edição.** Sistemas compatíveis aplicam a edição de regras a catálogos, fichas, tokens e combate da mesa inteira. Documentos da outra edição ficam guardados até você voltar a ela.
+- **Saiba o que há de novo.** O sino de atualizações do proprietário também lista módulos e sistemas mais novos do Marketplace.
+- **Detecte paredes com exemplos.** Pinte amostras no mapa, revise as paredes sugeridas e refine o resultado. Confirmar descarta os dados temporários do treino.
 
 O Map Builder continua disponível com desenho de salas, spray de objetos, doze
 tipos de mapa procedural e uma biblioteca opcional de 985 imagens top-down de
@@ -62,25 +62,25 @@ tipos de mapa procedural e uma biblioteca opcional de 985 imagens top-down de
 
 A arte incluída preserva os autores, arquivos originais e licenças: a maioria é
 CC0; Warlock's Gauntlet usa CC BY 3.0 e Omnihunter usa CC BY-SA 3.0. Consulte os
-[créditos e avisos completos](https://github.com/Gravewright/gravewright/blob/v0.4.3/THIRD_PARTY_NOTICES.pt-BR.md).
+[créditos e avisos completos](https://github.com/Gravewright/gravewright/blob/v0.4.5/THIRD_PARTY_NOTICES.pt-BR.md).
 2-Minute Tabletop não está incluído enquanto a autorização está pendente.
 
 [Conheça o editor](https://gravewright.com/pt-br.html#experience) ·
-[Guia do Map Builder 0.4.3](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/pt-BR/map-builder.md) ·
-[MCP e ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/pt-BR/mcp.md)
+[Guia do Map Builder 0.4.5](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/map-builder.md) ·
+[MCP e ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/mcp.md)
 
 Pare o VTT e faça backup conjunto de `.env`, `data/` e extensões locais antes
 de atualizar. A partir da 0.4.2, use o aplicativo nativo ou as atualizações
 compatíveis em **Administração → Atualizações**. Instalações na 0.4.0 ou anterior
-ainda exigem o pacote nativo completo da plataforma. As migrações aditivas de mapas 0017–0019 preservam as paredes existentes
-e guardam amostras privadas sem recortes de imagens. Recarregue as abas depois. O atualizador usa o ZIP interno;
+ainda exigem o pacote nativo completo da plataforma. Não há novas migrações depois
+da 0.4.3. Recarregue as abas depois. O atualizador usa o ZIP interno;
 trocar o executável gráfico exige o pacote da plataforma com o aplicativo
 fechado. O SDK permanece `1.0.0`.
 
-**[Baixar 0.4.3 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.3)** ·
-[Novidades e migração](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/releases/0.4.3.md#português) ·
-[Atualização e recuperação](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/pt-BR/upgrading.md) ·
-[Guia de uso](https://github.com/Gravewright/gravewright/blob/v0.4.3/docs/pt-BR/user-guide.md)
+**[Baixar 0.4.5 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.5)** ·
+[Novidades e migração](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/releases/0.4.5.md#português) ·
+[Atualização e recuperação](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/upgrading.md) ·
+[Guia de uso](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/user-guide.md)
 
 ### Escolha como jogar
 
@@ -93,11 +93,11 @@ Escolha sistemas e módulos pelo
 [Marketplace assinado](https://github.com/Gravewright/marketplace) ou use as APIs
 documentadas para criar ferramentas para o seu grupo.
 
-O **[Translator 0.1.6](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.6)**
+O **[Translator 0.1.7](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.7)**
 permite que cada jogador escolha inglês, português brasileiro ou espanhol para a
 interface compatível. Inglês é o padrão. Módulos independentes podem usar a mesma
 API oficial de tradução; nomes e histórias escritos pelo seu grupo permanecem como vocês criaram.
-Esta versão inclui traduções para os novos controles da mesa e do MapBuilder.
+A versão 0.1.7 cobre as novas permissões, apresentações e avisos de atualização.
 
 ### Encontre suas ferramentas
 
@@ -105,27 +105,25 @@ Esta versão inclui traduções para os novos controles da mesa e do MapBuilder.
 | --- | --- |
 | [Gravewright VTT](https://github.com/Gravewright/gravewright) | A mesa virtual, guias de instalação e APIs de integração. |
 | [Marketplace](https://github.com/Gravewright/marketplace) | Releases assinadas de módulos e sistemas. |
-| [3D Dice](https://github.com/Gravewright/Gravewright-3D-Dice) | Dados 3D para suas rolagens. |
+| [3D Dice](https://github.com/Gravewright/Gravewright-3D-Dice) | Dados 3D para suas rolagens: [0.1.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.3). Rolagens grandes animam até 10 dados, ou 15 com explosões; todos os resultados ficam no chat. |
 | [Translator](https://github.com/Gravewright/translator) | Localização oficial da interface e API de tradução compartilhada para módulos independentes. |
-| [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | Um pacote de sistema: [0.2.2](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.2.2), com regras 2014/SRD 5.1 e 2024/SRD 5.2.1, fichas, compêndios e automações de combate. |
+| [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | Um pacote de sistema: [0.2.3](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.2.3), com regras 2014/SRD 5.1 e 2024/SRD 5.2.1, criação guiada de personagens, compêndios e automações de combate. Exige o VTT 0.4.5. |
 | [Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) | Um pacote de sistema com fichas editáveis de personagens e NPCs, 13 modelos vazios de itens e automações SWADE: [0.1.4](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.1.4). |
 
-O DnD 5e SRD **0.2.2** inclui 317 monstros do SRD 5.1 e 330 do SRD 5.2.1,
-além de 2.535 entradas de itens em coleções parciais e licenciadas. No VTT
-**0.3.8**, seus 22 pacotes de compêndio aparecem em uma pasta com uma subpasta
-por edição, e a iniciativa usa lotes nativos. Esta versão corrige automações
-implementadas de CA, PV pela Constituição, itens de proteção e outras
-características declaradas do SRD.
+O DnD 5e SRD **0.2.3** inclui 317 monstros do SRD 5.1 e 330 do SRD 5.2.1,
+além de 2.535 entradas de itens em coleções parciais e licenciadas. Acrescenta
+criação guiada e evolução de personagens, ações de itens com aplicação por alvo e
+presets de condições e efeitos na janela Condições do token. O mestre seleciona
+as regras de 2014 ou 2024 para a mesa inteira.
 
-Instale o [pacote assinado 0.2.2 pelo Marketplace](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.2.2),
+Instale o [pacote assinado 0.2.3 pelo Marketplace](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.2.3),
 ou use o ZIP da release do sistema no instalador local de sistemas. Selecione
-**0.2.2** em **Configurações → Extensões** da mesa e recarregue as páginas abertas.
-Os VTTs **0.2.3** e **0.3.7** continuam compatíveis, com a lista de compêndios sem
-pastas e o fluxo anterior de iniciativa. O conteúdo dos compêndios permanece em
-inglês; jogadores podem copiar itens legíveis para fichas editáveis, enquanto
-importações para a biblioteca continuam exclusivas do mestre. Cópias existentes
-de itens corrigidos podem precisar ser adicionadas novamente pelo compêndio;
-veja as [notas da release](https://github.com/Gravewright/dnd-srd-5e/blob/v0.2.2/docs/releases/0.2.2.md#português-brasileiro)
+**0.2.3** em **Configurações → Extensões** da mesa, recarregue as páginas abertas e confira a
+edição em **Configurações → Sistema → Personalizar**: documentos da outra edição
+ficam ocultos até que ela seja selecionada. Esta versão exige o **VTT 0.4.5 ou mais
+recente**; hosts anteriores podem continuar com a 0.2.2. O conteúdo dos compêndios
+permanece em inglês, e importações para a biblioteca continuam exclusivas do mestre;
+veja as [notas da release](https://github.com/Gravewright/dnd-srd-5e/blob/v0.2.3/docs/releases/0.2.3.md#português-brasileiro)
 e o [guia de instalação e os limites de automação](https://github.com/Gravewright/dnd-srd-5e/blob/main/README.pt-BR.md).
 
 O pacote gratuito de Savage Worlds não inclui compêndios nem textos do livro.
