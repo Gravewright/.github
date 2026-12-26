@@ -70,10 +70,11 @@ CC0; Warlock's Gauntlet usa CC BY 3.0 e Omnihunter usa CC BY-SA 3.0. Consulte os
 Pare o VTT e faça backup conjunto de `.env`, `data/` e extensões locais antes
 de atualizar. A partir da 0.4.2, use o aplicativo nativo ou as atualizações
 compatíveis em **Administração → Atualizações**. Instalações na 0.4.0 ou anterior
-ainda exigem o pacote nativo completo da plataforma. Não há novas migrações depois
-da 0.4.3. Recarregue as abas depois. O atualizador usa o ZIP interno;
+ainda exigem o pacote nativo completo da plataforma. A atualização aplica sozinha
+as migrações do banco. Recarregue as abas depois. O atualizador usa o ZIP interno;
 trocar o executável gráfico exige o pacote da plataforma com o aplicativo
-fechado. O SDK permanece `1.0.0`.
+fechado. O SDK passa da `1.0.0` para a `1.3.0`; todos os pacotes do
+Marketplace a aceitam.
 
 **[Baixar 0.4.6 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.6)** ·
 [Novidades e migração](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/releases/0.4.6.md#português) ·

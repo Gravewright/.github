@@ -69,10 +69,11 @@ Warlock's Gauntlet uses CC BY 3.0 and Omnihunter uses CC BY-SA 3.0. See the
 Stop the VTT and back up `.env`, `data/` and local extensions together before
 upgrading. From 0.4.2, use the native application or compatible updates in
 **Administration → Updates**. Installations on 0.4.0 or earlier still require the
-complete native platform package. There are no new migrations after 0.4.3. Reload
-browser tabs afterwards.
+complete native platform package. The update applies its database migrations by
+itself. Reload browser tabs afterwards.
 The updater uses an internal payload ZIP; replacing the graphical executable
-requires the platform package with the application closed. The SDK remains `1.0.0`.
+requires the platform package with the application closed. The SDK goes from
+`1.0.0` to `1.3.0`; every Marketplace package accepts it.
 
 **[Download 0.4.6 and checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.6)** ·
 [Changes and migration](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/releases/0.4.6.md#english) ·
