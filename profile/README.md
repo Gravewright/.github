@@ -18,13 +18,12 @@ character sheets, dice and campaign notes together in a world you control.
 - **Carry the story forward.** Prepare sessions outside the table with journals, quests, clocks, clues and mind maps. Keep journal history and campaign notes together.
 - **Make the table yours.** Host your own installation and extend it with systems and modules from the Marketplace.
 
-Gravewright **0.4.5** lets you show a document to the players you choose, decide
-who can open each clock, clue or mind map and keep the whole table on one rules
-edition.
+Gravewright **0.4.6** sends each player only what that player may see, marks the
+fallen on the map and shows what an update breaks before you install it.
 
 ### Start your first table
 
-Choose your platform ZIP from the [0.4.5 release](https://github.com/Gravewright/gravewright/releases/tag/v0.4.5),
+Choose your platform ZIP from the [0.4.6 release](https://github.com/Gravewright/gravewright/releases/tag/v0.4.6),
 verify its SHA-256 and extract the complete folder. Open the launcher and click
 **Prepare and start**, then create your administrator account in the browser.
 
@@ -43,30 +42,29 @@ AppImage requires glibc 2.35+ and FUSE. macOS requires 13.5 or newer; Intel
 preparation also needs Apple's Command Line Tools. Packages are unsigned and
 macOS packages are not notarized. The complete Linux ZIP includes the AppImage
 and its required application files; Linux ARM64 has no graphical package yet. See the
-[launcher guide](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/en/launcher.md) and platform requirements.
+[launcher guide](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/en/launcher.md) and platform requirements.
 
 To invite players over your network or the internet, review network settings
-and follow the [hosting guide](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/en/deployment.md).
+and follow the [hosting guide](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/en/deployment.md).
 
-### Available now: Gravewright 0.4.5 Alpha
+### Available now: Gravewright 0.4.6 Alpha
 
-- **Show the right page.** Open a journal, sheet, item, clock, clue or mind map for chosen players with **Show Players**. The read-only view closes after 90 seconds, and saved permissions stay the same.
-- **Choose who sees each tool.** Set a default access level and individual player exceptions for clocks, clues and mind maps.
-- **Play one edition together.** Compatible systems apply a rules edition to catalogs, sheets, tokens and combat for the whole table. Documents of the other edition stay stored until you switch back.
-- **Know what is new.** The owner's update bell also lists newer modules and systems from the Marketplace.
-- **Detect walls from examples.** Paint samples on the map, review the suggested walls and refine them. Confirming discards the temporary training data.
+- **Keep your secrets.** Tokens out of sight, secret doors and hidden combatants no longer reach the players' browsers.
+- **Mark the fallen.** Mark a token as dead from its menu or the initiative list, with the mark you choose for the campaign. Systems and modules can use the same mark.
+- **Update without surprises.** See which modules stop working, and at which tables, before you install.
+- **Play in your language.** Languages come from packages; Translator brings Portuguese and Spanish.
 
 Map Builder remains available with room drawing, object spray, twelve procedural
 map types and an optional library of 985 top-down images from 18 credited sources.
 
 Included artwork retains its authors, original files and licenses: most is CC0;
 Warlock's Gauntlet uses CC BY 3.0 and Omnihunter uses CC BY-SA 3.0. See the
-[complete credits and notices](https://github.com/Gravewright/gravewright/blob/v0.4.5/THIRD_PARTY_NOTICES.md).
+[complete credits and notices](https://github.com/Gravewright/gravewright/blob/v0.4.6/THIRD_PARTY_NOTICES.md).
 2-Minute Tabletop is not included while permission is pending.
 
 [Explore the editor](https://gravewright.com/#experience) ·
-[Map Builder 0.4.5 guide](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/en/map-builder.md) ·
-[MCP and ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/en/mcp.md)
+[Map Builder 0.4.6 guide](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/en/map-builder.md) ·
+[MCP and ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/en/mcp.md)
 
 Stop the VTT and back up `.env`, `data/` and local extensions together before
 upgrading. From 0.4.2, use the native application or compatible updates in
@@ -76,10 +74,10 @@ browser tabs afterwards.
 The updater uses an internal payload ZIP; replacing the graphical executable
 requires the platform package with the application closed. The SDK remains `1.0.0`.
 
-**[Download 0.4.5 and checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.5)** ·
-[Changes and migration](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/releases/0.4.5.md#english) ·
-[Upgrade and recovery](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/en/upgrading.md) ·
-[User guide](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/en/user-guide.md)
+**[Download 0.4.6 and checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.6)** ·
+[Changes and migration](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/releases/0.4.6.md#english) ·
+[Upgrade and recovery](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/en/upgrading.md) ·
+[User guide](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/en/user-guide.md)
 
 ### Choose how you play
 
@@ -92,11 +90,11 @@ Choose systems and modules through the signed
 [Marketplace](https://github.com/Gravewright/marketplace), or use the documented
 APIs to create tools for your group.
 
-**[Translator 0.1.7](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.7)**
+**[Translator 0.1.8](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.8)**
 lets each player choose English, Brazilian Portuguese or Spanish for the
 supported interface. English is the default. Independent modules can use the
 same official translation API; names and stories written by your group remain yours.
-Version 0.1.7 covers the new permissions, presentations and update notices.
+Version 0.1.8 covers the 0.4.6 interface.
 
 ### Find your tools
 

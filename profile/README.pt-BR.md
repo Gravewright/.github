@@ -18,13 +18,12 @@ tokens, fichas, dados e anotações da campanha em um mundo que você controla.
 - **Leve a história adiante.** Prepare sessões fora da mesa com diários, missões, relógios, pistas e mapas mentais. Mantenha o histórico dos diários e as anotações da campanha juntos.
 - **Deixe a mesa com a sua cara.** Hospede sua instalação e adicione sistemas e módulos pelo Marketplace.
 
-O Gravewright **0.4.5** permite revelar um documento para os jogadores que você
-escolher, definir quem abre cada relógio, pista ou mapa mental e manter a mesa
-inteira na mesma edição de regras.
+O Gravewright **0.4.6** envia a cada jogador só o que ele pode ver, marca os
+caídos no mapa e mostra o que uma atualização quebra antes de você instalar.
 
 ### Comece sua primeira mesa
 
-Escolha o ZIP da sua plataforma na [release 0.4.5](https://github.com/Gravewright/gravewright/releases/tag/v0.4.5),
+Escolha o ZIP da sua plataforma na [release 0.4.6](https://github.com/Gravewright/gravewright/releases/tag/v0.4.6),
 confira o SHA-256 e extraia a pasta completa. Abra o launcher e clique em
 **Preparar e iniciar**. Depois, crie sua conta de administrador no navegador.
 
@@ -43,18 +42,17 @@ O AppImage exige glibc 2.35+ e FUSE. O macOS exige 13.5 ou superior; no Intel,
 a preparação também exige as Command Line Tools da Apple. Os pacotes não têm
 assinatura e os de macOS ainda não têm notarização. O ZIP Linux completo inclui
 o AppImage e os arquivos necessários; o Linux ARM64 ainda não tem pacote gráfico. Veja o
-[guia do launcher](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/launcher.md) e os requisitos de cada plataforma.
+[guia do launcher](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/pt-BR/launcher.md) e os requisitos de cada plataforma.
 
 Para convidar jogadores pela rede ou internet, revise as configurações de rede
-e siga o [guia de hospedagem](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/deployment.md).
+e siga o [guia de hospedagem](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/pt-BR/deployment.md).
 
-### Disponível: Gravewright 0.4.5 Alpha
+### Disponível: Gravewright 0.4.6 Alpha
 
-- **Revele a página certa.** Abra um diário, ficha, item, relógio, pista ou mapa mental para os jogadores escolhidos com **Revelar**. A visualização é somente para leitura, fecha após 90 segundos e não altera as permissões salvas.
-- **Escolha quem vê cada ferramenta.** Defina o acesso padrão e exceções por jogador para relógios, pistas e mapas mentais.
-- **Joguem na mesma edição.** Sistemas compatíveis aplicam a edição de regras a catálogos, fichas, tokens e combate da mesa inteira. Documentos da outra edição ficam guardados até você voltar a ela.
-- **Saiba o que há de novo.** O sino de atualizações do proprietário também lista módulos e sistemas mais novos do Marketplace.
-- **Detecte paredes com exemplos.** Pinte amostras no mapa, revise as paredes sugeridas e refine o resultado. Confirmar descarta os dados temporários do treino.
+- **Guarde seus segredos.** Tokens fora da visão, portas secretas e combatentes ocultos não chegam mais ao navegador dos jogadores.
+- **Marque os caídos.** Marque um token como morto pelo menu ou pela lista de iniciativa, com a marca que você escolher para a campanha. Sistemas e módulos podem usar a mesma marca.
+- **Atualize sem surpresa.** Veja quais módulos param de funcionar, e em quais mesas, antes de instalar.
+- **Jogue no seu idioma.** Os idiomas vêm de pacotes; o Translator traz português e espanhol.
 
 O Map Builder continua disponível com desenho de salas, spray de objetos, doze
 tipos de mapa procedural e uma biblioteca opcional de 985 imagens top-down de
@@ -62,12 +60,12 @@ tipos de mapa procedural e uma biblioteca opcional de 985 imagens top-down de
 
 A arte incluída preserva os autores, arquivos originais e licenças: a maioria é
 CC0; Warlock's Gauntlet usa CC BY 3.0 e Omnihunter usa CC BY-SA 3.0. Consulte os
-[créditos e avisos completos](https://github.com/Gravewright/gravewright/blob/v0.4.5/THIRD_PARTY_NOTICES.pt-BR.md).
+[créditos e avisos completos](https://github.com/Gravewright/gravewright/blob/v0.4.6/THIRD_PARTY_NOTICES.pt-BR.md).
 2-Minute Tabletop não está incluído enquanto a autorização está pendente.
 
 [Conheça o editor](https://gravewright.com/pt-br.html#experience) ·
-[Guia do Map Builder 0.4.5](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/map-builder.md) ·
-[MCP e ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/mcp.md)
+[Guia do Map Builder 0.4.6](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/pt-BR/map-builder.md) ·
+[MCP e ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/pt-BR/mcp.md)
 
 Pare o VTT e faça backup conjunto de `.env`, `data/` e extensões locais antes
 de atualizar. A partir da 0.4.2, use o aplicativo nativo ou as atualizações
@@ -77,10 +75,10 @@ da 0.4.3. Recarregue as abas depois. O atualizador usa o ZIP interno;
 trocar o executável gráfico exige o pacote da plataforma com o aplicativo
 fechado. O SDK permanece `1.0.0`.
 
-**[Baixar 0.4.5 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.5)** ·
-[Novidades e migração](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/releases/0.4.5.md#português) ·
-[Atualização e recuperação](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/upgrading.md) ·
-[Guia de uso](https://github.com/Gravewright/gravewright/blob/v0.4.5/docs/pt-BR/user-guide.md)
+**[Baixar 0.4.6 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.4.6)** ·
+[Novidades e migração](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/releases/0.4.6.md#português) ·
+[Atualização e recuperação](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/pt-BR/upgrading.md) ·
+[Guia de uso](https://github.com/Gravewright/gravewright/blob/v0.4.6/docs/pt-BR/user-guide.md)
 
 ### Escolha como jogar
 
@@ -93,11 +91,11 @@ Escolha sistemas e módulos pelo
 [Marketplace assinado](https://github.com/Gravewright/marketplace) ou use as APIs
 documentadas para criar ferramentas para o seu grupo.
 
-O **[Translator 0.1.7](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.7)**
+O **[Translator 0.1.8](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.8)**
 permite que cada jogador escolha inglês, português brasileiro ou espanhol para a
 interface compatível. Inglês é o padrão. Módulos independentes podem usar a mesma
 API oficial de tradução; nomes e histórias escritos pelo seu grupo permanecem como vocês criaram.
-A versão 0.1.7 cobre as novas permissões, apresentações e avisos de atualização.
+A versão 0.1.8 cobre a interface da 0.4.6.
 
 ### Encontre suas ferramentas
 
