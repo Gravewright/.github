@@ -107,20 +107,21 @@ Version 0.2.0 covers the 0.5.2 interface.
 | [Marketplace](https://github.com/Gravewright/marketplace) | Signed releases of modules and systems. |
 | [3D Dice](https://github.com/Gravewright/Gravewright-3D-Dice) | 3D dice for your rolls: [0.1.4](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.4). Large rolls animate up to 10 dice, or 15 with explosions; every result stays in chat. |
 | [Translator](https://github.com/Gravewright/translator) | Official interface localization and a shared translation API for independent modules. |
-| [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | One system package: [0.3.1](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.3.1), with 2014/SRD 5.1 and 2024/SRD 5.2.1 rules, guided character creation, compendiums and combat automation. Requires VTT 0.5.0. |
+| [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | One system package: [0.3.2](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.3.2), with 2014/SRD 5.1 and 2024/SRD 5.2.1 rules, guided character creation, compendiums and combat automation. Requires VTT 0.5.0. |
 | [Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) | One free system package with Wild Card, Extra and item sheets, table setup and SWADE automation. Requires VTT 0.5.0: [0.2.1](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.2.1). |
 
-DnD 5e SRD **0.3.1** includes 317 SRD 5.1 and 330 SRD 5.2.1 monsters, plus
+DnD 5e SRD **0.3.2** includes 317 SRD 5.1 and 330 SRD 5.2.1 monsters, plus
 2,536 item entries in partial, licensed collections. It has character,
 monster and item sheets, monsters with action buttons, spell areas on the map and
 its own turn order. The GM selects the 2014 or 2024 rules for the whole table.
 
-Install the signed [0.3.1 package from the Marketplace](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.1),
-or use the system release ZIP with the local system installer. Select **0.3.1**
+Install the signed [0.3.2 package from the Marketplace](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.2),
+or use the system release ZIP with the local system installer. Select **0.3.2**
 in the table's **Settings → Extensions**, reload open tables and check the edition
 under **Settings → System → Customize**. This version requires **VTT 0.5.0 or
-newer**; VTT 0.4.6 can keep 0.3.0. Content modules must accept system 0.3.1.
-See the [release notes](https://github.com/Gravewright/dnd-srd-5e/blob/v0.3.1/docs/releases/0.3.1.md)
+newer**; VTT 0.4.6 can keep 0.3.0. Content modules must accept system 0.3.2.
+Characters can also be filled in by hand or built from items created at the table.
+See the [release notes](https://github.com/Gravewright/dnd-srd-5e/blob/v0.3.2/docs/releases/0.3.2.md)
 and [installation guide and automation limits](https://github.com/Gravewright/dnd-srd-5e#readme).
 
 The free Savage Worlds package includes no compendiums or rulebook text. Version
