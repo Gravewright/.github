@@ -18,13 +18,13 @@ character sheets, dice and campaign notes together in a world you control.
 - **Carry the story forward.** Prepare sessions outside the table with journals, quests, clocks, clues and mind maps. Keep journal history and campaign notes together.
 - **Make the table yours.** Host your own installation and extend it with systems and modules from the Marketplace.
 
-Gravewright **0.6.1 Alpha** integrates floors with ordinary maps. Reuse a map or
-create a floor, connect stairs and see authorized tokens and lower-map artwork
-through openings while preserving combat and permissions.
+Gravewright **0.6.2 Alpha** lets you draw openings and stairs between map floors,
+keep hidden things in place, link players to their sheets and manage every
+account of your installation.
 
 ### Start your first table
 
-Choose your platform ZIP from the [0.6.1 release](https://github.com/Gravewright/gravewright/releases/tag/v0.6.1),
+Choose your platform ZIP from the [0.6.2 release](https://github.com/Gravewright/gravewright/releases/tag/v0.6.2),
 verify its SHA-256 and extract the complete folder. Open the launcher and click
 **Prepare and start**, then create your administrator account in the browser.
 
@@ -43,16 +43,19 @@ AppImage requires glibc 2.35+ and FUSE. macOS requires 13.5 or newer; Intel
 preparation also needs Apple's Command Line Tools. Packages are unsigned and
 macOS packages are not notarized. The complete Linux ZIP includes the AppImage
 and its required application files; Linux ARM64 has no graphical package yet. See the
-[launcher guide](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/en/launcher.md) and platform requirements.
+[launcher guide](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/en/launcher.md) and platform requirements.
 
 To invite players over your network or the internet, review network settings
-and follow the [hosting guide](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/en/deployment.md).
+and follow the [hosting guide](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/en/deployment.md).
 
-### Available now: Gravewright 0.6.1 Alpha
+### Available now: Gravewright 0.6.2 Alpha
 
 - **Build a connected location.** Floors use the existing Scenes directory, with their own maps, grids, content and access. Add an existing map, an empty map, an upload, a Map Builder map or a Universal VTT import.
-- **Look through openings.** Floor and ceiling surfaces control sight between related maps. Visible tokens are read-only projections; lower-map artwork is clipped by the server. Walls, fog, range and private floors still restrict sight.
-- **Use the stairs.** Paired regions transfer controlled tokens when entered and can follow their controlling players. Arrival checks prevent blocked destinations and immediate return loops.
+- **Draw the openings.** Drag a rectangle or click a polygon where the hole is. A token that enters falls to the floor below, and players see through it only what walls, fog, range and permissions allow.
+- **Draw the stairs.** Mark where they leave and where they arrive. They work in both directions and take the player along.
+- **Hide things in place.** Hidden tokens, images and drawings stay in the game at 30% opacity for the GM and are never sent to the players.
+- **Play as the character.** Link each player to a sheet from the participants list, and the chat shows the character's name. Expel a player from the same list.
+- **Control the accounts.** Settings → Users creates, edits, blocks and deletes the accounts of your installation.
 - **Keep the encounter.** Related floors share combat without replacing tokens, rounds or turns. Players receive only the combatants they may see.
 - **Preserve existing campaigns.** Legacy levels remain accessible and convert only after an explicit confirmation. Removing a floor relationship keeps the map and its contents.
 
@@ -65,12 +68,12 @@ map types and an optional library of 985 top-down images from 18 credited source
 
 Included artwork retains its authors, original files and licenses: most is CC0;
 Warlock's Gauntlet uses CC BY 3.0 and Omnihunter uses CC BY-SA 3.0. See the
-[complete credits and notices](https://github.com/Gravewright/gravewright/blob/v0.6.1/THIRD_PARTY_NOTICES.md).
+[complete credits and notices](https://github.com/Gravewright/gravewright/blob/v0.6.2/THIRD_PARTY_NOTICES.md).
 2-Minute Tabletop is not included while permission is pending.
 
 [Explore the editor](https://gravewright.com/#map-builder) ·
-[Map Builder guide](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/en/map-builder.md) ·
-[MCP and ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/en/mcp.md)
+[Map Builder guide](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/en/map-builder.md) ·
+[MCP and ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/en/mcp.md)
 
 Stop the VTT and back up `.env`, `data/` and local extensions together before
 upgrading. From 0.4.2, use the native application or compatible updates in
@@ -79,12 +82,12 @@ complete native platform package. The update applies its database migrations by
 itself. Reload browser tabs afterwards.
 The updater uses an internal payload ZIP; replacing the graphical executable
 requires the platform package with the application closed. The browser module API is `1.0.1`. Packages for the previous API must be
-ported; stored data is retained. See the [module migration guide](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/en/module-upgrade.md).
+ported; stored data is retained. See the [module migration guide](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/en/module-upgrade.md).
 
-**[Download 0.6.1 and checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.6.1)** ·
-[Changes and migration](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/releases/0.6.1.md#english) ·
-[Upgrade and recovery](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/en/upgrading.md) ·
-[User guide](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/en/user-guide.md)
+**[Download 0.6.2 and checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.6.2)** ·
+[Changes and migration](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/releases/0.6.2.md#english) ·
+[Upgrade and recovery](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/en/upgrading.md) ·
+[User guide](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/en/user-guide.md)
 
 ### Choose how you play
 
@@ -97,7 +100,7 @@ Choose systems and modules through the signed
 [Marketplace](https://github.com/Gravewright/marketplace), or use the documented
 APIs to create tools for your group.
 
-**[Translator 0.2.1](https://github.com/Gravewright/translator/releases/tag/v0.2.1)**
+**[Translator 0.2.2](https://github.com/Gravewright/translator/releases/tag/v0.2.2)**
 provides English, Brazilian Portuguese and Spanish interface catalogs, including
 the floor, opening and stair controls. English is the default. Authored campaign
 text is not translated automatically.

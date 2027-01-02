@@ -18,13 +18,13 @@ tokens, fichas, dados e anotações da campanha em um mundo que você controla.
 - **Leve a história adiante.** Prepare sessões fora da mesa com diários, missões, relógios, pistas e mapas mentais. Mantenha o histórico dos diários e as anotações da campanha juntos.
 - **Deixe a mesa com a sua cara.** Hospede sua instalação e adicione sistemas e módulos pelo Marketplace.
 
-O Gravewright **0.6.1 Alpha** integra andares aos mapas comuns. Reutilize um mapa
-ou crie um andar, conecte escadas e veja tokens autorizados e a imagem dos mapas
-inferiores por aberturas, preservando o combate e as permissões.
+O Gravewright **0.6.2 Alpha** permite desenhar aberturas e escadas entre andares,
+manter itens ocultos no lugar, vincular jogadores às fichas e controlar todas as
+contas da sua instalação.
 
 ### Comece sua primeira mesa
 
-Escolha o ZIP da sua plataforma na [release 0.6.1](https://github.com/Gravewright/gravewright/releases/tag/v0.6.1),
+Escolha o ZIP da sua plataforma na [release 0.6.2](https://github.com/Gravewright/gravewright/releases/tag/v0.6.2),
 confira o SHA-256 e extraia a pasta completa. Abra o launcher e clique em
 **Preparar e iniciar**. Depois, crie sua conta de administrador no navegador.
 
@@ -43,16 +43,19 @@ O AppImage exige glibc 2.35+ e FUSE. O macOS exige 13.5 ou superior; no Intel,
 a preparação também exige as Command Line Tools da Apple. Os pacotes não têm
 assinatura e os de macOS ainda não têm notarização. O ZIP Linux completo inclui
 o AppImage e os arquivos necessários; o Linux ARM64 ainda não tem pacote gráfico. Veja o
-[guia do launcher](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/pt-BR/launcher.md) e os requisitos de cada plataforma.
+[guia do launcher](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/pt-BR/launcher.md) e os requisitos de cada plataforma.
 
 Para convidar jogadores pela rede ou internet, revise as configurações de rede
-e siga o [guia de hospedagem](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/pt-BR/deployment.md).
+e siga o [guia de hospedagem](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/pt-BR/deployment.md).
 
-### Disponível: Gravewright 0.6.1 Alpha
+### Disponível: Gravewright 0.6.2 Alpha
 
 - **Prepare um local conectado.** Andares usam a aba Cenas, com mapas, grades, conteúdo e acesso próprios. Adicione um mapa existente, vazio, enviado, criado no Map Builder ou importado de Universal VTT.
-- **Veja através das aberturas.** Superfícies de piso e teto controlam a visão entre mapas relacionados. Tokens visíveis são projeções somente leitura; a imagem dos mapas inferiores é recortada pelo servidor. Paredes, névoa, alcance e andares privados continuam limitando a visão.
-- **Use as escadas.** Regiões pareadas transferem tokens controlados ao entrar e podem levar seus jogadores. A chegada verifica destinos bloqueados e evita retornos imediatos em ciclo.
+- **Desenhe as aberturas.** Arraste um retângulo ou clique um polígono onde fica o buraco. O token que entra cai no andar de baixo, e os jogadores veem por ali só o que paredes, névoa, alcance e permissões deixam.
+- **Desenhe as escadas.** Marque de onde saem e onde chegam. Elas funcionam nos dois sentidos e levam o jogador junto.
+- **Oculte no lugar.** Tokens, imagens e desenhos ocultos ficam no jogo a 30% de opacidade para o mestre e nunca são enviados aos jogadores.
+- **Jogue como o personagem.** Vincule cada jogador a uma ficha na lista de participantes, e o chat mostra o nome do personagem. Expulse um jogador na mesma lista.
+- **Controle as contas.** Configurações → Usuários cria, edita, bloqueia e exclui as contas da sua instalação.
 - **Mantenha o encontro.** Andares relacionados compartilham o combate sem substituir tokens, rodadas ou turnos. Cada jogador recebe apenas os participantes que pode ver.
 - **Preserve as campanhas.** Níveis antigos continuam acessíveis e só são convertidos após confirmação explícita. Remover a relação de andar mantém o mapa e seu conteúdo.
 
@@ -66,12 +69,12 @@ tipos de mapa procedural e uma biblioteca opcional de 985 imagens top-down de
 
 A arte incluída preserva os autores, arquivos originais e licenças: a maioria é
 CC0; Warlock's Gauntlet usa CC BY 3.0 e Omnihunter usa CC BY-SA 3.0. Consulte os
-[créditos e avisos completos](https://github.com/Gravewright/gravewright/blob/v0.6.1/THIRD_PARTY_NOTICES.pt-BR.md).
+[créditos e avisos completos](https://github.com/Gravewright/gravewright/blob/v0.6.2/THIRD_PARTY_NOTICES.pt-BR.md).
 2-Minute Tabletop não está incluído enquanto a autorização está pendente.
 
 [Conheça o editor](https://gravewright.com/pt-br.html#map-builder) ·
-[Guia do Map Builder](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/pt-BR/map-builder.md) ·
-[MCP e ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/pt-BR/mcp.md)
+[Guia do Map Builder](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/pt-BR/map-builder.md) ·
+[MCP e ComfyUI](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/pt-BR/mcp.md)
 
 Pare o VTT e faça backup conjunto de `.env`, `data/` e extensões locais antes
 de atualizar. A partir da 0.4.2, use o aplicativo nativo ou as atualizações
@@ -80,12 +83,12 @@ ainda exigem o pacote nativo completo da plataforma. A atualização aplica sozi
 as migrações do banco. Recarregue as abas depois. O atualizador usa o ZIP interno;
 trocar o executável gráfico exige o pacote da plataforma com o aplicativo
 fechado. A API de módulos no navegador é a `1.0.1`. Pacotes da API anterior precisam de
-adaptação; os dados permanecem. Veja o [guia de migração](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/pt-BR/module-upgrade.md).
+adaptação; os dados permanecem. Veja o [guia de migração](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/pt-BR/module-upgrade.md).
 
-**[Baixar 0.6.1 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.6.1)** ·
-[Novidades e migração](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/releases/0.6.1.md#português) ·
-[Atualização e recuperação](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/pt-BR/upgrading.md) ·
-[Guia de uso](https://github.com/Gravewright/gravewright/blob/v0.6.1/docs/pt-BR/user-guide.md)
+**[Baixar 0.6.2 e checksums](https://github.com/Gravewright/gravewright/releases/tag/v0.6.2)** ·
+[Novidades e migração](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/releases/0.6.2.md#português) ·
+[Atualização e recuperação](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/pt-BR/upgrading.md) ·
+[Guia de uso](https://github.com/Gravewright/gravewright/blob/v0.6.2/docs/pt-BR/user-guide.md)
 
 ### Escolha como jogar
 
@@ -98,7 +101,7 @@ Escolha sistemas e módulos pelo
 [Marketplace assinado](https://github.com/Gravewright/marketplace) ou use as APIs
 documentadas para criar ferramentas para o seu grupo.
 
-O **[Translator 0.2.1](https://github.com/Gravewright/translator/releases/tag/v0.2.1)**
+O **[Translator 0.2.2](https://github.com/Gravewright/translator/releases/tag/v0.2.2)**
 fornece catálogos em inglês, português brasileiro e espanhol, incluindo os
 controles de andares, aberturas e escadas. Inglês é o padrão. Textos autorais da
 campanha não são traduzidos automaticamente.
